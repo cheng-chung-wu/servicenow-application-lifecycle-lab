@@ -1,0 +1,61 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# VS Code local settings
+.vscode/
+
+# Local SQLite databases and WAL companion files
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Additional SQLite files and rollback journals
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-journal
+*.db-journal
+
+# Generated data exports
+/exports/
+/data/*.sql
+/data/*.csv
+*.export.sql
+*.export.csv
+
+# Private keys and local credential files
+*.key
+*.pem
+*.p12
+*.pfx
+*.ppk
+id_rsa
+id_ed25519
+/credentials.local.json
+
+# Postman exports
+*.postman_collection.json
+*.postman_environment.json
+*.postman_globals.json
+/postman-exports/
+
+# Coverage, build output and tooling caches
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+/build/
+/dist/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
